@@ -1,70 +1,64 @@
-Welcome to the Horizon-Europe-MDA wiki!
+# Horizon Intelligence Wiki
 
-## Table of Contents
+Welcome to the Horizon Intelligence Wiki! This wiki serves as the central documentation hub for our advanced research intelligence platform.
 
-### 1. Getting Started
-- [Project Overview](getting-started/overview.md)
-- [Installation Guide](getting-started/installation.md)
-- [Quick Start Guide](getting-started/quickstart.md)
-- [Configuration](getting-started/configuration.md)
+## Quick Navigation
 
-### 2. Architecture
-- [System Architecture](architecture/system-architecture.md)
-- [Backend Architecture](architecture/backend.md)
-- [Frontend Architecture](architecture/frontend.md)
-- [Database Design](architecture/database.md)
-- [Vector Store](architecture/vector-store.md)
+- [Getting Started](Getting-Started)
+- [System Architecture](System-Architecture)
+- [Development Guide](Development-Guide)
+- [API Documentation](API-Documentation)
+- [Deployment Guide](Deployment-Guide)
+- [Troubleshooting](Troubleshooting)
 
-### 3. Development
-- [Development Setup](development/setup.md)
-- [Coding Standards](development/coding-standards.md)
-- [Testing Guide](development/testing.md)
-- [Debugging Guide](development/debugging.md)
-- [Performance Optimization](development/performance.md)
+## Project Overview
 
-### 4. API Documentation
-- [API Overview](api/overview.md)
-- [Authentication](api/authentication.md)
-- [Endpoints Reference](api/endpoints.md)
-- [Error Handling](api/errors.md)
-- [Rate Limiting](api/rate-limiting.md)
+Horizon Intelligence is a comprehensive research platform that combines advanced AI capabilities with powerful analytical tools to support research and decision-making processes.
 
-### 5. Frontend Guide
-- [Component Library](frontend/components.md)
-- [State Management](frontend/state-management.md)
-- [Routing](frontend/routing.md)
-- [Styling Guide](frontend/styling.md)
-- [Internationalization](frontend/i18n.md)
+### Key Features
 
-### 6. Backend Guide
-- [Database Operations](backend/database.md)
-- [Document Processing](backend/document-processing.md)
-- [Vector Store Operations](backend/vector-store.md)
-- [Authentication](backend/authentication.md)
-- [Background Tasks](backend/tasks.md)
+- **Intelligent Chatbot**
+  - Natural language interaction
+  - Context-aware responses
+  - Research assistance
+  - Document analysis
 
-### 7. Deployment
-- [Deployment Guide](deployment/guide.md)
-- [Environment Setup](deployment/environment.md)
-- [Monitoring](deployment/monitoring.md)
-- [Scaling](deployment/scaling.md)
-- [Backup and Recovery](deployment/backup.md)
+- **Interactive Map**
+  - Geographic data visualization
+  - Research location tracking
+  - Spatial analysis tools
+  - Custom map layers
 
-### 8. Troubleshooting
-- [Common Issues](troubleshooting/common-issues.md)
-- [Error Messages](troubleshooting/errors.md)
-- [Performance Issues](troubleshooting/performance.md)
-- [Security Issues](troubleshooting/security.md)
+- **Metrics Dashboard**
+  - Data visualization
+  - Custom metric tracking
+  - Performance indicators
+  - Trend analysis
 
-### 9. Contributing
-- [Contributing Guide](contributing/guide.md)
-- [Code Review Process](contributing/code-review.md)
-- [Release Process](contributing/releases.md)
-- [Documentation Guidelines](contributing/documentation.md)
+- **Analysis Tools**
+ 
 
-### 10. Security
-- [Security Overview](security/overview.md)
-- [Authentication](security/authentication.md)
-- [Authorization](security/authorization.md)
-- [Data Protection](security/data-protection.md)
-- [API Security](security/api-security.md) 
+### Technology Stack
+
+- **Frontend**: Next.js 14 (React framework)
+- **Backend**: FastAPI, Python 3.11
+- **Database**: ChromaDB
+- **AI**: OpenAI Integration
+- **Maps**: OpenStreetMap/Leaflet
+- **Deployment**: 
+  - Frontend: Vercel
+  - Backend: Azure Container Instances
+  - Database: Azure ChromaDB
+- **Containerization**: Docker
+- **CI/CD**: GitHub Actions
+
+## Contributing
+
+We welcome contributions! Please see our [Contributing Guide](Contributing-Guide) for details on how to get involved.
+
+## Support
+
+If you encounter any issues or have questions:
+1. Check our [Troubleshooting Guide](Troubleshooting)
+2. Open an issue on GitHub
+3. Contact the maintainers
