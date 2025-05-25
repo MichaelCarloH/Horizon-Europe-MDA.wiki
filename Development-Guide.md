@@ -74,20 +74,17 @@
 ### Running Tests
 ```bash
 cd backend
-python -m pytest tests/yourtest.py
+python tests/yourtest.py
 ```
 
 ## Code Style
-
-- Use Black for Python formatting
-- Use ESLint for JavaScript/TypeScript
 - Follow existing code patterns
 - Write clear comments
 
 ## Common Tasks
 
 ### Adding a New API Endpoint
-1. Add route in `backend/src/routes/`
+1. Add route in main.py or generalize and make PR
 2. Add tests in `backend/tests/`
 3. Update API documentation
 
