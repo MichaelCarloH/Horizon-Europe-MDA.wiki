@@ -8,8 +8,6 @@ Welcome to the Horizon Intelligence Wiki! This wiki serves as the central docume
 - [System Architecture](System-Architecture)
 - [Development Guide](Development-Guide)
 - [API Documentation](API-Documentation)
-- [Deployment Guide](Deployment-Guide)
-- [Troubleshooting](Troubleshooting)
 
 ## Project Overview
 
