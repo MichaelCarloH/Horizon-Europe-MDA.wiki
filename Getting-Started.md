@@ -69,6 +69,7 @@ OPENAI_API_KEY=your_openai_api_key
 
 # ChromaDB Configuration
 CHROMA_PATH=./data/chroma #or your preferred path
+```
 
 ### Metrics Dashboard
 - Monitor key indicators
